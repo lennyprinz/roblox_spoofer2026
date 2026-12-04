@@ -37,3 +37,53 @@ down the latest official client in one run.
 git clone https://github.com/YOUR_USERNAME/roblox-spoofer.git
 cd roblox-spoofer
 python roblox_spoofer.py
+```
+
+The script requests admin rights on its own — no need to right-click.
+
+### CLI options
+
+```text
+python roblox_spoofer.py [OPTIONS]
+
+  --yes, -y          skip the confirmation prompt
+  --no-reinstall     clean only, don't download / launch the installer
+```
+
+### Example output
+
+```
+==================================================================
+  ROBLOX SPOOFER - deep clean + reinstall
+==================================================================
+[*] Latest version GUID: version-a6be0dc9d0dd480e
+[*] Folders removed : 4
+[*] Registry keys   : 9
+[*] All Roblox files removed - machine is clean.
+[*] Downloading Roblox Player installer...
+    downloading 100%  (4.8/4.8 MB)
+[*] Done.
+```
+
+## ⚠️ Read before running
+
+- **Everything is deleted permanently.** There is no undo.
+- All local session data is wiped — know your **Roblox login credentials** first.
+- Use on **your own machine** only.
+
+## Troubleshooting
+
+| Problem | Solution |
+|:--------|:---------|
+| `locked / access denied` on some folders | Antivirus / Hyperion still holds file handles. Reboot, run again. |
+| `HTTP 403` on download | The script rotates between `setup.rbxcdn.com`, `setup-ec.rbxcdn.com` and roblox.com automatically. Worst case: grab the installer from [roblox.com/download](https://www.roblox.com/download). |
+| UAC prompt never appears | Launch your terminal as Administrator and rerun. |
+
+## Requirements
+
+- Windows 10 / 11
+- Python 3.8 or newer
+
+## License
+
+[MIT](LICENSE)
